@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-212908-4F15-GudaySahinLowerOrderConditionalRecurrence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $m$ and $r$ be positive integers with $r>3$. Consider real sequences $(q_n)_{n\\ge 0}$ defined by Equation (1).\n\n$$\nq_n=\\sum_{j=1}^{m} a_{n\\bmod r,j}\\,q_{n-j}\\qquad(n\\ge m).\n$$\n\nLet $k=\\lceil m/r\\rceil$ be the least positive integer with $m\\le kr$. Equation (2) has order $kr^2$, the largest lag in the displayed recurrence. For each of the ranges $m<r$ and $m>r$, find a constant-coefficient linear recurrence for these sequences whose order is strictly smaller than $kr^2$. In forward form the requested relation is\n\n$$\nq_{n+d}=\\sum_{j=0}^{d-1} b_j\\,q_{n+j}\\qquad(n\\ge 0),\n\\qquad 1\\le d<kr^2.\n$$",
+          "title": "Lower-order recurrences for general conditional sequences with period greater than three",
+          "value": "A reduction in order would shorten the initial segment needed to recover the sequence by a constant-coefficient rule."
+        },
+        "zh": {
+          "statement": "设 $m$ 和 $r$ 为正整数，且 $r>3$。考虑由式（1）定义的实数序列 $(q_n)_{n\\ge 0}$。\n\n$$\nq_n=\\sum_{j=1}^{m} a_{n\\bmod r,j}\\,q_{n-j}\\qquad(n\\ge m).\n$$\n\n令 $k=\\lceil m/r\\rceil$ 为满足 $m\\le kr$ 的最小正整数。式（2）的阶数为 $kr^2$，即所列递推中的最大滞后。在 $m<r$ 和 $m>r$ 两个范围内，分别求出适用于这类序列的常系数线性递推，使其阶数严格小于 $kr^2$。所求关系用向前递推的形式写为\n\n$$\nq_{n+d}=\\sum_{j=0}^{d-1} b_j\\,q_{n+j}\\qquad(n\\ge 0),\n\\qquad 1\\le d<kr^2.\n$$",
+          "title": "周期大于三的一般条件序列的低阶递推",
+          "value": "降低递推阶数可以缩短用常系数关系重建数列所需的初始段。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Emre Güday",
+          "Murat Sahin"
+        ],
+        "locator": "Open Problem Two on page sixteen. Equations One and Two on page two give the input recurrence and the comparison order.",
+        "path": "README.md",
+        "prior_credit": "Emre Güday and Murat Sahin posed the question. D. Panario, M. Sahin, Q. Wang and W. Webb established the baseline recurrence cited in the introduction.",
+        "revision": "65d5fc581fe908f40d94b9c299240ea20f2f7dae",
+        "sha256": "6abaaebcb50604c1a6c4c8631aa8914c2a1b48447a1d43ae498ddabb06327bcb"
+      },
+      "state": "preparing",
+      "target_digest": "1b2d542c4001ddf46d6572c2ed50d021db08455d9e402bdac0233462f7188d75"
+    }
+  }
 }
