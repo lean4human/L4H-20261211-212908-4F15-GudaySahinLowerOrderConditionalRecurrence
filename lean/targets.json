@@ -24,6 +24,30 @@
           "value": "降低递推阶数可以缩短用常系数关系重建数列所需的初始段。"
         }
       },
+      "review": {
+        "boundary_cases": "The first source equality is at the input order. The first forward output equality starts at zero. Input orders that are larger integer multiples of the period still belong to the question.",
+        "correspondence": {
+          "conclusion": "A positive candidate order strictly below the comparison order and a corresponding real coefficient list give a constant coefficient forward recurrence valid for every sequence from the fixed table.",
+          "correspondence": "The finite lag index is incremented only for the input sum. The output uses zero-based offsets. The natural quotient is the ceiling in the comparison order.",
+          "definitions": "Relation One on page two defines the sequence by a real coefficient row indexed by the current residue and by positive lags bounded by the input order.",
+          "hypotheses": "The parameters are positive integers, the period exceeds three, the parameters are unequal in the two stated ranges, and the coefficient entries and original initial terms are arbitrary reals.",
+          "reviewer": "site-review-s5JvmELXGknu5AZ-VUoNX9Xv4HeueoHI1jFlxjauDQs",
+          "scope": "The target retains both strict ranges of Open Problem Two. The sign question and the count of admissible coefficient products are separate questions in the article.",
+          "source_statement": "Open Problem Two on page sixteen asks for a recurrence of strictly lower order than Relation Two for general conditional sequences when the period exceeds three, in both strict ranges of the input order."
+        },
+        "dependencies": "The formal proposition imports Mathlib for real arithmetic, natural remainders and a finite sum. The comparison recurrence serves only to specify the numerical bound.",
+        "domains": "Natural numbers index the sequences and orders. Finite natural indices enumerate table entries and output coefficients, all of which are real.",
+        "evidence": {
+          "audit_sha256": "118700eae3d911d07979524e49bea29cae6e3b889a11eef089ab23e221a5e502",
+          "owner_pull_request": 1,
+          "proposal_sha256": "674f86ea682ff5c89e990a65330a2b3062d0465b6fbd7ebb269135fbd60208ce"
+        },
+        "nonvacuity": "For any real table and any vector of initial real terms, the defining rule uniquely determines a sequence by induction on its index.",
+        "preparer": "site-publication-65d5fc581fe908f40d94b9c299240ea20f2f7dae",
+        "reviewer": "site-review-s5JvmELXGknu5AZ-VUoNX9Xv4HeueoHI1jFlxjauDQs",
+        "source_sha256": "6abaaebcb50604c1a6c4c8631aa8914c2a1b48447a1d43ae498ddabb06327bcb",
+        "target_digest": "1b2d542c4001ddf46d6572c2ed50d021db08455d9e402bdac0233462f7188d75"
+      },
       "source": {
         "authors": [
           "Emre Güday",
@@ -35,7 +59,7 @@
         "revision": "65d5fc581fe908f40d94b9c299240ea20f2f7dae",
         "sha256": "6abaaebcb50604c1a6c4c8631aa8914c2a1b48447a1d43ae498ddabb06327bcb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1b2d542c4001ddf46d6572c2ed50d021db08455d9e402bdac0233462f7188d75"
     }
   }
