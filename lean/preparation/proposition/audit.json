@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Period four is admitted. The case of equal order and period is outside the two ranges written on page sixteen.",
+      "clause": "parameter-domain",
+      "conclusion": "Each permitted pair enters the same obligation to produce a strictly lower order rule for every table.",
+      "definitions": "The period counts residue classes and the positive input order counts consecutive earlier terms available to the defining rule.",
+      "dependencies": "The period guard supplies positivity to the natural remainder bound needed to index a row.",
+      "hypotheses": "The guards require a period strictly above three, a positive input order, and one of the two strict comparisons of order and period.",
+      "nonvacuity": "Period four with input orders one and five gives instances on both sides of the split.",
+      "quantifiers": "The proposition first universally quantifies the natural numbers giving the period and input order.",
+      "scope_and_credit": "Page sixteen expressly sets the period guard and the two strict ranges. Page two fixes the input order convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first constrained index the largest lag reaches index zero. Natural subtraction is in range at every allowed index.",
+      "clause": "source-recurrence",
+      "conclusion": "The equality uses exactly the paper’s real coefficient times earlier term for each positive lag in the input window.",
+      "definitions": "The coefficient row is the current index modulo the period. The finite lag index plus one converts to the paper’s one-based lag.",
+      "dependencies": "The finite sum uses real addition and multiplication. The proof in the row index only establishes that the remainder fits.",
+      "hypotheses": "The input order is positive, the residue is less than the period, and the current index is at least the input order.",
+      "nonvacuity": "Given the free initial terms, each later term is specified by previously defined terms, so the antecedent has actual solutions.",
+      "quantifiers": "The condition on any supplied sequence requires the defining equality at every natural index from the input order onward.",
+      "scope_and_credit": "This is Relation One on page two, with the residue substituted into the corresponding coefficient row.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All initial terms precede the first input equality. The allowed coefficient column range begins at lag one and ends at the input order.",
+      "clause": "coefficient-and-initial-data",
+      "conclusion": "Each assignment of initial values supplies a sequence covered by the implication once its later terms follow Relation One.",
+      "definitions": "The finite row and column types give a rectangular table. Coordinates below the input order constitute the initial data.",
+      "dependencies": "The recurrence condition captures this initial-value construction extensionally, using a sequence on natural indices.",
+      "hypotheses": "Page two allows arbitrary real coefficients and arbitrary real initial terms, including zero and repeated entries.",
+      "nonvacuity": "Induction on the index extends every assignment of the initial terms to one sequence, since every positive lag decreases the current index.",
+      "quantifiers": "Every real table is allowed. The sequence binder ranges over every real-valued function on the natural numbers satisfying the input rule.",
+      "scope_and_credit": "Page two attributes the general conditional recurrence to Panario, Sahin, Wang and Webb. Güday and Sahin ask the order question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the input order is below the period, the ceiling is one. For a positive multiple of the period the exact quotient is used.",
+      "clause": "strict-order-comparison",
+      "conclusion": "The candidate order must be positive and strictly below the ceiling times the square of the period.",
+      "definitions": "Natural division of the input order plus the period minus one by the period is the least positive ceiling from the paper.",
+      "dependencies": "The comparison uses the largest displayed lag in Relation Two and the characteristic polynomial degree stated on page two.",
+      "hypotheses": "Both operands are positive by the domain guards, so the natural subtraction and division encode ordinary ceiling arithmetic.",
+      "nonvacuity": "A period of at least four and a positive ceiling give a comparison order above one, giving nonempty numerical room for a candidate.",
+      "quantifiers": "After fixing the period, input order and table, the target asks for a natural-number order satisfying both inequalities.",
+      "scope_and_credit": "The bound is the comparison order from Panario and coauthors as quoted on page two. The strict inequality is Güday and Sahin’s question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Changing the initial values keeps the witnesses fixed. A new table may use a new order and new coefficients.",
+      "clause": "uniformity-in-initial-values",
+      "conclusion": "A proposed rule must work for every input sequence generated from the fixed table, for the full forward window.",
+      "definitions": "The witnesses are one finite list of constant coefficients and a positive order, determined for a fixed source table.",
+      "dependencies": "Page two states that the comparison coefficients depend on the source coefficients and that extra starting terms come from the source sequence.",
+      "hypotheses": "The source rule is the antecedent on each sequence quantified under the same witnesses, with free original initial values.",
+      "nonvacuity": "Arbitrary initial vectors give genuine different sequences for a fixed table, so the universal implication has substantive content.",
+      "quantifiers": "The existential order and real coefficients follow the universal table binder and precede the binder over sequences.",
+      "scope_and_credit": "The target reads Open Problem Two as asking for a rule for the whole family of sequences generated by one table.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At forward index zero the left term has index equal to the order and the right terms use precisely the preceding window.",
+      "clause": "constant-coefficient-recurrence",
+      "conclusion": "The monic forward equality and the strict bound express the positive existence proposition posed by the open problem.",
+      "definitions": "The finite output sum uses offsets from zero through the candidate order minus one, and the left term advances by the candidate order.",
+      "dependencies": "The forward normalization follows the initial-segment convention and the zero-origin form of Relation Three on page three.",
+      "hypotheses": "The original sequence supplies all starting terms of the candidate rule as an inherited initial segment.",
+      "nonvacuity": "A real coefficient is fixed across all indices and initial values of its table, so the output condition requires a genuine common rule.",
+      "quantifiers": "For the fixed witnesses and each sequence satisfying the input rule, the forward equality is required at every natural index.",
+      "scope_and_credit": "Open Problem Two specifies a strict order comparison. The signed coefficient requirement on the same page belongs to Conjecture One.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "674f86ea682ff5c89e990a65330a2b3062d0465b6fbd7ebb269135fbd60208ce",
+  "repository": "lean4human/L4H-20261211-212908-4F15-GudaySahinLowerOrderConditionalRecurrence",
+  "reviewer_operation": "site-review-s5JvmELXGknu5AZ-VUoNX9Xv4HeueoHI1jFlxjauDQs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Open Problem Two on page sixteen supplies the period guard, both ranges and the strict comparison. Page two gives the residue-indexed real recurrence, arbitrary initial values, and the comparison degree as the square of the period times the least positive ceiling. The frozen positive existence statement covers every real table and requires one rule for all its initial vectors. It uses the first complete forward window, as in the initial-value convention and the forward form on page three. Relation Two is cited for its order. Its printed lower index belongs to that displayed comparison relation. Open Problem One and the two numbered conjectures specify different tasks in the same article.",
+  "source_digest": "6abaaebcb50604c1a6c4c8631aa8914c2a1b48447a1d43ae498ddabb06327bcb",
+  "target_id": "proposition"
+}
